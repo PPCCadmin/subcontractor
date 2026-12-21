@@ -1,9 +1,21 @@
 import { jitteredCoords } from './geocode.js'
 
-export const CANONICAL_SERVICES = [
-  'Milling',
+// A service that names a more specific kind of business. Its words are used
+// up once matched, so "Asphalt Plant" is an asphalt plant and is not also
+// ticked as Asphalt, and "Sealcoat Suppliers" is not also ticked as Sealcoat.
+const SPECIFIC_SERVICES = [
   'Asphalt Plant',
   'Concrete Plant',
+  'Sealcoat Suppliers',
+  'Equipment Rental',
+  'Specialty Services',
+  'Micro Paving',
+  'Soil Stabilization'
+]
+
+export const CANONICAL_SERVICES = [
+  ...SPECIFIC_SERVICES,
+  'Milling',
   'Aggregate',
   'Trucking',
   'Dumping',
@@ -19,37 +31,42 @@ export const CANONICAL_SERVICES = [
 const SERVICE_PATTERNS = {
   Milling: [/\bmill(ing)?\b/, /\bmills?\b/],
   'Asphalt Plant': [
-    /asphalt\s*plant/,
+    /asp(ha|ah)lt\s*plant/,
     /own[s]?\s+(their\s+)?(own\s+)?plant/,
     /plant\s+owner/
   ],
   'Concrete Plant': [/concrete\s*plant/, /ready\s*mix/],
+  'Sealcoat Suppliers': [/seal\s*coat(ing)?\s*suppl(y|ies|iers?)/],
+  'Equipment Rental': [/equipment\s*rentals?/, /\brentals?\b/],
+  'Specialty Services': [/spec[a-z]*\s*services?/],
+  'Micro Paving': [/micro\s*(paving|pave|surfacing)/],
+  'Soil Stabilization': [/soil\s*stabili[sz]/, /stabili[sz]ation/],
   // Material / hauling supplier categories that BUs are allowed to see
   Aggregate: [/aggregate/, /gravel/, /\bstone\b/, /quarry/, /sand\s*(and|&)?\s*gravel/, /\bagg\b/],
   Trucking: [/truck(ing)?/, /haul(ing|er)?/, /dump\s*truck/, /freight/, /flatbed/, /lowboy/],
   Dumping: [/landfill/, /disposal/, /tipping/, /dump\s*(site|station|fee|yard|ing\s*site)/, /recycl(e|ing)\s*(center|yard)/, /transfer\s*station/],
-  Asphalt: [/asphalt/, /paving/, /blacktop/, /overlay/, /mill\s*and\s*pave/],
+  Asphalt: [/asp(ha|ah)lt/, /paving/, /blacktop/, /overlay/, /mill\s*and\s*pave/],
   Concrete: [/concrete/, /flat\s*work/, /flatwork/],
-  Sealcoat: [/seal\s*coat/, /sealing/, /\bseal\b/],
+  Sealcoat: [/seal\s*coat/, /sealcaot/, /selacoat/, /sealing/, /\bseal\b/],
   Striping: [/strip(e|ing)/, /line\s*striping/, /pavement\s*marking/],
   'Crack Fill': [/crack\s*fill/, /crackfill/, /crack\s*seal/],
   Patching: [/patch(ing|work)?/, /pothole/],
   Testing: [/testing/]
 }
 
+// Turns the services typed for a subcontractor into categories.
 export function canonicalizeServices(text) {
   if (!text) return []
-  const normalizedText = String(text).toLowerCase()
+  let remaining = String(text).toLowerCase()
   const hits = []
   for (const key of CANONICAL_SERVICES) {
-    for (const pattern of SERVICE_PATTERNS[key]) {
-      if (pattern.test(normalizedText)) {
-        hits.push(key)
-        break
-      }
+    if (!SERVICE_PATTERNS[key].some(pattern => pattern.test(remaining))) continue
+    hits.push(key)
+    if (SPECIFIC_SERVICES.includes(key)) {
+      for (const pattern of SERVICE_PATTERNS[key]) remaining = remaining.replace(new RegExp(pattern.source, 'g'), ' ')
     }
   }
-  return [...new Set(hits)]
+  return hits
 }
 
 export function normalizeName(name) {
@@ -148,9 +165,7 @@ export function buildSub(raw) {
     servicesRaw: raw.servicesRaw?.trim() || null,
     canonicalServices: raw.canonicalServices?.length
       ? raw.canonicalServices
-      : canonicalizeServices(
-          `${raw.servicesRaw || ''} ${raw.notes || ''}`
-        ),
+      : canonicalizeServices(raw.servicesRaw),
     notes: raw.notes?.trim() || null,
     status: raw.status || 'New',
     businessStructure: raw.businessStructure || null,

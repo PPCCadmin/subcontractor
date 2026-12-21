@@ -2,21 +2,11 @@ import { getSubs } from './lib/api.js'
 
 const LS_KEY_PROJECTS = 'hpp-projects-v2'
 
+// Categories are shown exactly as stored: they come from the services typed in
+// the vetted list, or from what an admin ticked. Nothing is guessed from the
+// company name.
 function normalizedServices(sub) {
-  const services = [...new Set((sub.canonicalServices || []).filter(Boolean))]
-  const raw = String(sub.servicesRaw || '')
-  const name = String(sub.companyName || '')
-  const combined = `${raw} ${name}`
-  const sealcoatVariant = /\b(seal\s*coat(?:ing)?|sealcaot(?:ing)?|selacoat(?:ing)?|sealcaoting)\b/i
-
-  if (sealcoatVariant.test(combined) && !services.includes('Sealcoat Suppliers') && !services.includes('Sealcoat')) {
-    services.push('Sealcoat')
-  }
-
-  const testingProvider = /\btesting\b/i.test(name) || /^\s*testing\s*$/i.test(raw)
-  if (testingProvider && !services.includes('Testing')) services.push('Testing')
-
-  return services
+  return [...new Set((sub.canonicalServices || []).filter(Boolean))]
 }
 
 // Contacts live in sub.contacts; exactly one is marked primary. Older records
@@ -142,6 +132,7 @@ export const SERVICE_TAXONOMY = [
   'Micro Paving',
   'Soil Stabilization',
   'Equipment Rental',
+  'Specialty Services',
   'Testing',
 ]
 

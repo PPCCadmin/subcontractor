@@ -28,6 +28,7 @@ npm run build && npm start
 
 ## Data
 1,539 vetted subcontractors preloaded in public/subcontractors.json (from the "Vetted 12_18_26" spreadsheet, loaded 2026-12-21).
+Each sub's service categories come only from the services typed in that spreadsheet (`servicesRaw`): one category per typed service, nothing inferred from the company name, and a plant or supplier is not also given the general trade.
 Edits never change that file: each edited or added subcontractor is saved as its own JSON document in storage and merged over the seed data when the app loads.
 
 ### The list before 2026-12-21 (backup)
@@ -73,7 +74,7 @@ The server enforces all of this and relies on Azure Container Apps authenticatio
 - Competitor (orange) - Acquired by Rose Paving / Atlantic Southern / etc.
 
 ## Service Taxonomy
-Milling, Asphalt, Asphalt Plant, Concrete, Concrete Plant, Sealcoat, Striping, Crack Fill, Patching, Testing
+Milling, Asphalt, Asphalt Plant, Concrete, Concrete Plant, Aggregate, Trucking, Dumping, Sealcoat, Sealcoat Suppliers, Striping, Crack Fill, Patching, Micro Paving, Soil Stabilization, Equipment Rental, Specialty Services, Testing
 
 ## Roadmap (Phase 2+)
 - COI/W-9 file attachments (3-5 year retention)

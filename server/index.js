@@ -25,6 +25,15 @@ const seedById = new Map(seed.map(sub => [sub.id, sub]))
 // The starting list as it was before the vetted list replaced it.
 const REPLACED_ON = '2026-12-21'
 const oldSeedFile = path.join(root, 'server', 'backups', `subcontractors-before-${REPLACED_ON}.json`)
+// The list's service categories were rebuilt from the typed services (rev 2).
+// A record saved before that still carries the old categories, so it takes its
+// services from the list. Every save is stamped, so later admin edits are kept.
+const SERVICES_REV = 2
+function withListServices(sub) {
+  const listed = seedById.get(sub.id)
+  if (!listed || (sub.servicesRev || 1) >= SERVICES_REV) return sub
+  return { ...sub, servicesRaw: listed.servicesRaw, canonicalServices: listed.canonicalServices }
+}
 // Storage is checked once at startup; until then (or if it fails) the app is
 // read-only and admins are told why.
 let store = null
@@ -60,9 +69,9 @@ function clean(sub) {
 async function updateSub(id, change) {
   for (let attempt = 0; attempt < 5; attempt += 1) {
     const current = await store.get(id)
-    const base = current?.sub ?? seedById.get(id)
+    const base = current ? withListServices(current.sub) : seedById.get(id)
     if (!base) return null
-    const next = change(structuredClone(base))
+    const next = { ...change(structuredClone(base)), servicesRev: SERVICES_REV }
     try {
       await store.put(id, next, current ? current.etag : null)
       return next
@@ -101,7 +110,7 @@ app.get('/api/subs', asyncRoute(async (req, res) => {
       problem = describeStorageError(error)
     }
   }
-  const subs = withSaved(seed, saved)
+  const subs = withSaved(seed, saved.map(withListServices))
 
   // Each user only receives the subcontractors they're allowed to see.
   const user = await getUser(req)

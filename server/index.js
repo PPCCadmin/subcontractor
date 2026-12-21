@@ -25,14 +25,19 @@ const seedById = new Map(seed.map(sub => [sub.id, sub]))
 // The starting list as it was before the vetted list replaced it.
 const REPLACED_ON = '2026-12-21'
 const oldSeedFile = path.join(root, 'server', 'backups', `subcontractors-before-${REPLACED_ON}.json`)
-// The list's service categories were rebuilt from the typed services (rev 2).
-// A record saved before that still carries the old categories, so it takes its
-// services from the list. Every save is stamped, so later admin edits are kept.
+// A saved record is a full copy of the subcontractor, so two things in it can
+// fall behind the list and are brought back in line whenever it is read:
+// - The map pin. Pins can't be changed in the app, so the list's pin always wins.
+// - Service categories. They were rebuilt from the typed services (rev 2); a
+//   record saved before that takes its services from the list. Every save is
+//   stamped, so categories an admin changes afterwards are kept.
 const SERVICES_REV = 2
-function withListServices(sub) {
+function withListData(sub) {
   const listed = seedById.get(sub.id)
-  if (!listed || (sub.servicesRev || 1) >= SERVICES_REV) return sub
-  return { ...sub, servicesRaw: listed.servicesRaw, canonicalServices: listed.canonicalServices }
+  if (!listed) return sub
+  const current = { ...sub, lat: listed.lat, lng: listed.lng, locationAccuracy: listed.locationAccuracy }
+  if ((sub.servicesRev || 1) >= SERVICES_REV) return current
+  return { ...current, servicesRaw: listed.servicesRaw, canonicalServices: listed.canonicalServices }
 }
 // Storage is checked once at startup; until then (or if it fails) the app is
 // read-only and admins are told why.
@@ -69,7 +74,7 @@ function clean(sub) {
 async function updateSub(id, change) {
   for (let attempt = 0; attempt < 5; attempt += 1) {
     const current = await store.get(id)
-    const base = current ? withListServices(current.sub) : seedById.get(id)
+    const base = current ? withListData(current.sub) : seedById.get(id)
     if (!base) return null
     const next = { ...change(structuredClone(base)), servicesRev: SERVICES_REV }
     try {
@@ -110,7 +115,7 @@ app.get('/api/subs', asyncRoute(async (req, res) => {
       problem = describeStorageError(error)
     }
   }
-  const subs = withSaved(seed, saved.map(withListServices))
+  const subs = withSaved(seed, saved.map(withListData))
 
   // Each user only receives the subcontractors they're allowed to see.
   const user = await getUser(req)

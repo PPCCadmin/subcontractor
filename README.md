@@ -29,6 +29,7 @@ npm run build && npm start
 ## Data
 1,539 vetted subcontractors preloaded in public/subcontractors.json (from the "Vetted 12_18_26" spreadsheet, loaded 2026-12-21).
 Each sub's service categories come only from the services typed in that spreadsheet (`servicesRaw`): one category per typed service, nothing inferred from the company name, and a plant or supplier is not also given the general trade.
+Map pins were looked up from each address: the US Census geocoder first, then OpenStreetMap for the addresses Census did not find. `locationAccuracy` is `exact` when the house number was matched (1,358) and `approximate` when only the street (89) or only the town (92) could be placed. A saved record always uses the pin from this file.
 Edits never change that file: each edited or added subcontractor is saved as its own JSON document in storage and merged over the seed data when the app loads.
 
 ### The list before 2026-12-21 (backup)

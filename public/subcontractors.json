@@ -230,9 +230,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 44.048245,
-    "lng": -121.302405,
-    "locationAccuracy": "approximate"
+    "lat": 44.050025,
+    "lng": -121.299796,
+    "locationAccuracy": "exact"
   },
   {
     "id": "39547c67-4288-424d-8aa7-9eb4ef7159fc",
@@ -2145,9 +2145,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 29.843042,
-    "lng": -95.467374,
-    "locationAccuracy": "approximate"
+    "lat": 29.625512,
+    "lng": -95.200201,
+    "locationAccuracy": "exact"
   },
   {
     "id": "94ea85d2-cf6b-4b2b-9c9e-1bc68da147a5",
@@ -2413,9 +2413,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.61312,
-    "lng": -111.895968,
-    "locationAccuracy": "approximate"
+    "lat": 40.621181,
+    "lng": -111.790428,
+    "locationAccuracy": "exact"
   },
   {
     "id": "d56f21ad-85f7-43ab-97e4-6175c243eab9",
@@ -4317,8 +4317,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 26.700555,
-    "lng": -80.12936,
+    "lat": 26.713049,
+    "lng": -80.078711,
     "locationAccuracy": "approximate"
   },
   {
@@ -4628,8 +4628,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.729821,
-    "lng": -111.905621,
+    "lat": 40.797567,
+    "lng": -111.917536,
     "locationAccuracy": "approximate"
   },
   {
@@ -5005,9 +5005,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 27.794084,
-    "lng": -82.338503,
-    "locationAccuracy": "approximate"
+    "lat": 27.857911,
+    "lng": -82.323207,
+    "locationAccuracy": "exact"
   },
   {
     "id": "5a50a58e-b212-48d3-aa01-2530e06164d2",
@@ -5824,9 +5824,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.6475,
-    "lng": -88.0895,
-    "locationAccuracy": "approximate"
+    "lat": 41.674361,
+    "lng": -88.057631,
+    "locationAccuracy": "exact"
   },
   {
     "id": "bb3a04c4-4b55-4692-9c2a-e11b8b7a2ccd",
@@ -5935,8 +5935,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.846837,
-    "lng": -111.932359,
+    "lat": 40.821072,
+    "lng": -111.915623,
     "locationAccuracy": "approximate"
   },
   {
@@ -5972,8 +5972,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.846837,
-    "lng": -111.932359,
+    "lat": 40.838456,
+    "lng": -111.912037,
     "locationAccuracy": "approximate"
   },
   {
@@ -6009,8 +6009,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.846837,
-    "lng": -111.932359,
+    "lat": 40.821072,
+    "lng": -111.915623,
     "locationAccuracy": "approximate"
   },
   {
@@ -6049,9 +6049,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.065282,
-    "lng": -75.536021,
-    "locationAccuracy": "approximate"
+    "lat": 40.041119,
+    "lng": -75.579539,
+    "locationAccuracy": "exact"
   },
   {
     "id": "5dab7036-fac3-4400-8dc2-b2ba3962b839",
@@ -6382,8 +6382,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 42.267173,
-    "lng": -83.543354,
+    "lat": 42.298842,
+    "lng": -83.447889,
     "locationAccuracy": "approximate"
   },
   {
@@ -6876,8 +6876,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 42.920998,
-    "lng": -85.657797,
+    "lat": 42.991616,
+    "lng": -85.588156,
     "locationAccuracy": "approximate"
   },
   {
@@ -8589,9 +8589,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 42.63307,
-    "lng": -88.933843,
-    "locationAccuracy": "approximate"
+    "lat": 42.584233,
+    "lng": -89.017971,
+    "locationAccuracy": "exact"
   },
   {
     "id": "c9d286fd-c14d-4356-8ca0-265dbb19d3e7",
@@ -9106,9 +9106,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 38.7957,
-    "lng": -77.6139,
-    "locationAccuracy": "approximate"
+    "lat": 38.788619,
+    "lng": -77.594063,
+    "locationAccuracy": "exact"
   },
   {
     "id": "80ad6b98-7b04-48cd-aa23-7eb2cbc3dba7",
@@ -10322,8 +10322,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 42.2838,
-    "lng": -85.687329,
+    "lat": 42.258902,
+    "lng": -85.6449,
     "locationAccuracy": "approximate"
   },
   {
@@ -11098,8 +11098,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.097473,
-    "lng": -90.295119,
+    "lat": 32.209714,
+    "lng": -90.237051,
     "locationAccuracy": "approximate"
   },
   {
@@ -11410,8 +11410,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.198796,
-    "lng": -110.941697,
+    "lat": 32.158666,
+    "lng": -110.892084,
     "locationAccuracy": "approximate"
   },
   {
@@ -11447,8 +11447,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.4367,
-    "lng": -111.2254,
+    "lat": 32.424949,
+    "lng": -111.184076,
     "locationAccuracy": "approximate"
   },
   {
@@ -12005,9 +12005,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.430218,
-    "lng": -112.347817,
-    "locationAccuracy": "approximate"
+    "lat": 33.452814,
+    "lng": -112.326978,
+    "locationAccuracy": "exact"
   },
   {
     "id": "302fc9b1-eaae-407f-819a-d27c8712ad08",
@@ -12079,9 +12079,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 30.451306,
-    "lng": -91.190446,
-    "locationAccuracy": "approximate"
+    "lat": 30.427656,
+    "lng": -91.008386,
+    "locationAccuracy": "exact"
   },
   {
     "id": "69060a9f-d2b9-49d3-b32f-9713b9417dad",
@@ -12375,8 +12375,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 42.473542,
-    "lng": -71.149216,
+    "lat": 42.508937,
+    "lng": -71.146475,
     "locationAccuracy": "approximate"
   },
   {
@@ -12856,9 +12856,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 39.263267,
-    "lng": -84.432381,
-    "locationAccuracy": "approximate"
+    "lat": 39.113603,
+    "lng": -84.418433,
+    "locationAccuracy": "exact"
   },
   {
     "id": "384f3396-e6f5-41b2-b12b-a10b2e66371d",
@@ -13189,9 +13189,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 30.309144,
-    "lng": -95.457009,
-    "locationAccuracy": "approximate"
+    "lat": 30.264835,
+    "lng": -95.455122,
+    "locationAccuracy": "exact"
   },
   {
     "id": "4de5d9d0-260d-4c1e-a73e-e3571d861c1b",
@@ -14891,9 +14891,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.212966,
-    "lng": -90.163237,
-    "locationAccuracy": "approximate"
+    "lat": 32.333731,
+    "lng": -90.137182,
+    "locationAccuracy": "exact"
   },
   {
     "id": "597c0ad4-f344-42ae-b371-974f74a0d944",
@@ -15261,8 +15261,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 29.507624,
-    "lng": -95.092782,
+    "lat": 29.483539,
+    "lng": -95.123139,
     "locationAccuracy": "approximate"
   },
   {
@@ -15446,8 +15446,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 34.623576,
-    "lng": -92.498109,
+    "lat": 34.606493,
+    "lng": -92.532174,
     "locationAccuracy": "approximate"
   },
   {
@@ -16001,8 +16001,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.001688,
-    "lng": -102.078114,
+    "lat": 31.994151,
+    "lng": -102.172061,
     "locationAccuracy": "approximate"
   },
   {
@@ -16223,8 +16223,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 39.636203,
-    "lng": -79.964608,
+    "lat": 39.607637,
+    "lng": -79.975307,
     "locationAccuracy": "approximate"
   },
   {
@@ -17888,8 +17888,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 37.20883,
-    "lng": -93.321361,
+    "lat": 37.218503,
+    "lng": -93.365596,
     "locationAccuracy": "approximate"
   },
   {
@@ -17925,8 +17925,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 38.697623,
-    "lng": -90.432952,
+    "lat": 38.696106,
+    "lng": -90.427305,
     "locationAccuracy": "approximate"
   },
   {
@@ -19001,8 +19001,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.398317,
-    "lng": -97.212852,
+    "lat": 32.410581,
+    "lng": -97.153915,
     "locationAccuracy": "approximate"
   },
   {
@@ -19115,9 +19115,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.897252,
-    "lng": -96.901768,
-    "locationAccuracy": "approximate"
+    "lat": 32.884678,
+    "lng": -96.916878,
+    "locationAccuracy": "exact"
   },
   {
     "id": "e4aca000-fa5d-41b0-8f64-876229063841",
@@ -19267,8 +19267,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.741331,
-    "lng": -96.285464,
+    "lat": 32.73231,
+    "lng": -96.342923,
     "locationAccuracy": "approximate"
   },
   {
@@ -20178,8 +20178,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.131603,
-    "lng": -106.626245,
+    "lat": 35.173652,
+    "lng": -106.599546,
     "locationAccuracy": "approximate"
   },
   {
@@ -20733,9 +20733,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 27.752492,
-    "lng": -97.460437,
-    "locationAccuracy": "approximate"
+    "lat": 27.714998,
+    "lng": -97.391721,
+    "locationAccuracy": "exact"
   },
   {
     "id": "aedace87-7443-4b4e-aaf0-21dacafc2266",
@@ -21399,9 +21399,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 39.886078,
-    "lng": -75.051546,
-    "locationAccuracy": "approximate"
+    "lat": 39.886158,
+    "lng": -75.060615,
+    "locationAccuracy": "exact"
   },
   {
     "id": "f8755109-f008-45e1-889f-3b10ac41f5eb",
@@ -22028,8 +22028,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 31.308629,
-    "lng": -85.548138,
+    "lat": 31.31812,
+    "lng": -85.494326,
     "locationAccuracy": "approximate"
   },
   {
@@ -22546,9 +22546,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.085327,
-    "lng": -80.888592,
-    "locationAccuracy": "approximate"
+    "lat": 35.10076,
+    "lng": -80.894734,
+    "locationAccuracy": "exact"
   },
   {
     "id": "7bcb4bd8-7ea9-42e8-b7c9-5e51e1d619f0",
@@ -24425,8 +24425,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 42.1681,
-    "lng": -88.4281,
+    "lat": 42.154733,
+    "lng": -88.426359,
     "locationAccuracy": "approximate"
   },
   {
@@ -24573,9 +24573,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 38.731374,
-    "lng": -87.695526,
-    "locationAccuracy": "approximate"
+    "lat": 38.716693,
+    "lng": -87.682431,
+    "locationAccuracy": "exact"
   },
   {
     "id": "5f2ec4e4-f628-441d-9f34-90933c3cdae4",
@@ -25017,8 +25017,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 42.228975,
-    "lng": -88.294792,
+    "lat": 42.213292,
+    "lng": -88.312455,
     "locationAccuracy": "approximate"
   },
   {
@@ -25276,8 +25276,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 47.48855,
-    "lng": -92.465398,
+    "lat": 47.484771,
+    "lng": -92.445087,
     "locationAccuracy": "approximate"
   },
   {
@@ -25498,8 +25498,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 44.745401,
-    "lng": -92.841036,
+    "lat": 44.751246,
+    "lng": -92.97398,
     "locationAccuracy": "approximate"
   },
   {
@@ -25572,9 +25572,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 45.556867,
-    "lng": -93.634891,
-    "locationAccuracy": "approximate"
+    "lat": 45.548981,
+    "lng": -93.58354,
+    "locationAccuracy": "exact"
   },
   {
     "id": "7e981738-f842-4877-a21b-bda3311962ee",
@@ -25609,8 +25609,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 44.999877,
-    "lng": -93.048352,
+    "lat": 45.015343,
+    "lng": -92.992549,
     "locationAccuracy": "approximate"
   },
   {
@@ -26312,9 +26312,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 45.22535,
-    "lng": -93.090033,
-    "locationAccuracy": "approximate"
+    "lat": 45.212701,
+    "lng": -93.034166,
+    "locationAccuracy": "exact"
   },
   {
     "id": "aa8af0fd-db04-43df-9593-244d8c241318",
@@ -27459,9 +27459,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 39.423314,
-    "lng": -74.569222,
-    "locationAccuracy": "approximate"
+    "lat": 39.407437,
+    "lng": -74.538971,
+    "locationAccuracy": "exact"
   },
   {
     "id": "9c089ac6-5e6a-45b8-825e-e8d72a16ff58",
@@ -27644,8 +27644,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 39.772514,
-    "lng": -74.952884,
+    "lat": 39.742775,
+    "lng": -74.942101,
     "locationAccuracy": "approximate"
   },
   {
@@ -27718,9 +27718,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.748901,
-    "lng": -74.167617,
-    "locationAccuracy": "approximate"
+    "lat": 40.759157,
+    "lng": -74.165152,
+    "locationAccuracy": "exact"
   },
   {
     "id": "3b019c97-3671-485a-97e6-b5043e411443",
@@ -27940,8 +27940,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.094151,
-    "lng": -74.667731,
+    "lat": 41.057024,
+    "lng": -74.685024,
     "locationAccuracy": "approximate"
   },
   {
@@ -28051,8 +28051,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.561052,
-    "lng": -74.536367,
+    "lat": 40.567534,
+    "lng": -74.562787,
     "locationAccuracy": "approximate"
   },
   {
@@ -28162,8 +28162,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 39.889011,
-    "lng": -75.111706,
+    "lat": 39.894055,
+    "lng": -75.128009,
     "locationAccuracy": "approximate"
   },
   {
@@ -28273,8 +28273,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.771289,
-    "lng": -74.148996,
+    "lat": 40.750423,
+    "lng": -74.126019,
     "locationAccuracy": "approximate"
   },
   {
@@ -28421,8 +28421,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.569622,
-    "lng": -84.195556,
+    "lat": 40.601971,
+    "lng": -84.267797,
     "locationAccuracy": "approximate"
   },
   {
@@ -29346,8 +29346,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.893466,
-    "lng": -83.891807,
+    "lat": 40.885454,
+    "lng": -83.897185,
     "locationAccuracy": "approximate"
   },
   {
@@ -29938,9 +29938,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 44.911428,
-    "lng": -89.612766,
-    "locationAccuracy": "approximate"
+    "lat": 44.923517,
+    "lng": -89.601196,
+    "locationAccuracy": "exact"
   },
   {
     "id": "635e32fb-66ff-42d5-acf6-f8fc97dc3098",
@@ -30234,9 +30234,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.489553,
-    "lng": -79.899419,
-    "locationAccuracy": "approximate"
+    "lat": 40.506337,
+    "lng": -80.118315,
+    "locationAccuracy": "exact"
   },
   {
     "id": "d4034004-f2ea-43ae-8083-498f8613e413",
@@ -30419,9 +30419,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.999,
-    "lng": -80.497,
-    "locationAccuracy": "approximate"
+    "lat": 41.019504,
+    "lng": -80.499189,
+    "locationAccuracy": "exact"
   },
   {
     "id": "06d54959-ca03-4624-8496-0b1931abac0a",
@@ -30567,8 +30567,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.119487,
-    "lng": -78.768776,
+    "lat": 41.133277,
+    "lng": -78.777187,
     "locationAccuracy": "approximate"
   },
   {
@@ -30974,8 +30974,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.740432,
-    "lng": -75.832957,
+    "lat": 40.744561,
+    "lng": -75.790268,
     "locationAccuracy": "approximate"
   },
   {
@@ -31011,8 +31011,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.417,
-    "lng": -79.222,
+    "lat": 40.415034,
+    "lng": -79.223911,
     "locationAccuracy": "approximate"
   },
   {
@@ -31196,9 +31196,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.2229,
-    "lng": -75.3988,
-    "locationAccuracy": "approximate"
+    "lat": 40.237467,
+    "lng": -75.413177,
+    "locationAccuracy": "exact"
   },
   {
     "id": "6f09c9d8-ef64-4270-b258-9c46ee801b6b",
@@ -32935,8 +32935,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 34.612522,
-    "lng": -79.019713,
+    "lat": 34.590099,
+    "lng": -79.083881,
     "locationAccuracy": "approximate"
   },
   {
@@ -32972,8 +32972,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.150116,
-    "lng": -77.155277,
+    "lat": 35.149695,
+    "lng": -77.154699,
     "locationAccuracy": "approximate"
   },
   {
@@ -33231,8 +33231,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.227257,
-    "lng": -81.333584,
+    "lat": 35.228597,
+    "lng": -81.348007,
     "locationAccuracy": "approximate"
   },
   {
@@ -33490,9 +33490,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 34.760675,
-    "lng": -82.284758,
-    "locationAccuracy": "approximate"
+    "lat": 34.753053,
+    "lng": -82.269428,
+    "locationAccuracy": "exact"
   },
   {
     "id": "9c85e9d4-f331-472b-86c5-e2080c1d3ef7",
@@ -33601,8 +33601,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 34.54989,
-    "lng": -82.707064,
+    "lat": 34.542534,
+    "lng": -82.695948,
     "locationAccuracy": "approximate"
   },
   {
@@ -34822,9 +34822,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 30.987005,
-    "lng": -97.915003,
-    "locationAccuracy": "approximate"
+    "lat": 31.083515,
+    "lng": -98.00503,
+    "locationAccuracy": "exact"
   },
   {
     "id": "81a6a9b7-1eda-493f-b665-16f2dca091b9",
@@ -34896,9 +34896,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.897252,
-    "lng": -96.901768,
-    "locationAccuracy": "approximate"
+    "lat": 32.884678,
+    "lng": -96.916878,
+    "locationAccuracy": "exact"
   },
   {
     "id": "05656812-1e51-4fa0-b316-c33c4fd9ffc0",
@@ -35007,9 +35007,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.208983,
-    "lng": -95.857738,
-    "locationAccuracy": "approximate"
+    "lat": 32.180585,
+    "lng": -95.959001,
+    "locationAccuracy": "exact"
   },
   {
     "id": "7c6646f9-ec66-4422-a284-b838d51b730c",
@@ -35044,8 +35044,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 30.570662,
-    "lng": -98.278286,
+    "lat": 30.502996,
+    "lng": -98.301222,
     "locationAccuracy": "approximate"
   },
   {
@@ -35081,8 +35081,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 29.545,
-    "lng": -98.908,
+    "lat": 29.519471,
+    "lng": -98.9665,
     "locationAccuracy": "approximate"
   },
   {
@@ -35636,8 +35636,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.289676,
-    "lng": -95.34862,
+    "lat": 32.288324,
+    "lng": -95.328728,
     "locationAccuracy": "approximate"
   },
   {
@@ -35673,8 +35673,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 32.741331,
-    "lng": -96.285464,
+    "lat": 32.73231,
+    "lng": -96.342923,
     "locationAccuracy": "approximate"
   },
   {
@@ -35784,8 +35784,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 31.508113,
-    "lng": -97.084606,
+    "lat": 31.510948,
+    "lng": -97.099692,
     "locationAccuracy": "approximate"
   },
   {
@@ -35858,8 +35858,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 27.554815,
-    "lng": -99.483088,
+    "lat": 27.608934,
+    "lng": -99.52003,
     "locationAccuracy": "approximate"
   },
   {
@@ -35969,8 +35969,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 27.306795,
-    "lng": -98.675421,
+    "lat": 27.274621,
+    "lng": -98.698102,
     "locationAccuracy": "approximate"
   },
   {
@@ -36080,8 +36080,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.483086,
-    "lng": -98.689668,
+    "lat": 33.386992,
+    "lng": -98.816468,
     "locationAccuracy": "approximate"
   },
   {
@@ -36191,9 +36191,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 28.7455,
-    "lng": -82.0612,
-    "locationAccuracy": "approximate"
+    "lat": 28.788816,
+    "lng": -82.077383,
+    "locationAccuracy": "exact"
   },
   {
     "id": "c682d00e-f885-430d-b426-f2ab695ca7ef",
@@ -36302,8 +36302,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 29.7519,
-    "lng": -82.4248,
+    "lat": 29.78918,
+    "lng": -82.482214,
     "locationAccuracy": "approximate"
   },
   {
@@ -36487,8 +36487,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 29.995422,
-    "lng": -81.678778,
+    "lat": 29.958617,
+    "lng": -81.685536,
     "locationAccuracy": "approximate"
   },
   {
@@ -36561,9 +36561,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 30.202518,
-    "lng": -81.578225,
-    "locationAccuracy": "approximate"
+    "lat": 30.192406,
+    "lng": -81.575674,
+    "locationAccuracy": "exact"
   },
   {
     "id": "72c9c938-e756-4b2d-b587-824c3fe781af",
@@ -36857,9 +36857,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 28.254892,
-    "lng": -82.188484,
-    "locationAccuracy": "approximate"
+    "lat": 28.290287,
+    "lng": -82.187927,
+    "locationAccuracy": "exact"
   },
   {
     "id": "cc6f7cec-7c5c-4d15-a6bb-9dfb1b209ef8",
@@ -37227,8 +37227,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.748894,
-    "lng": -84.081466,
+    "lat": 33.701386,
+    "lng": -84.088521,
     "locationAccuracy": "approximate"
   },
   {
@@ -37449,9 +37449,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.62623,
-    "lng": -84.383141,
-    "locationAccuracy": "approximate"
+    "lat": 33.604935,
+    "lng": -84.399537,
+    "locationAccuracy": "exact"
   },
   {
     "id": "9002c2b9-eff8-45ea-bf36-3c86170d6b1e",
@@ -37708,8 +37708,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 38.222541,
-    "lng": -85.566653,
+    "lat": 38.203426,
+    "lng": -85.681637,
     "locationAccuracy": "approximate"
   },
   {
@@ -38041,8 +38041,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 37.02004,
-    "lng": -88.237024,
+    "lat": 37.001045,
+    "lng": -88.237799,
     "locationAccuracy": "approximate"
   },
   {
@@ -38747,9 +38747,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.61312,
-    "lng": -111.895968,
-    "locationAccuracy": "approximate"
+    "lat": 40.621181,
+    "lng": -111.790428,
+    "locationAccuracy": "exact"
   },
   {
     "id": "3fe65465-3734-4029-bd1b-00c8caa75b68",
@@ -39043,8 +39043,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 37.108225,
-    "lng": -113.583307,
+    "lat": 37.042839,
+    "lng": -113.53443,
     "locationAccuracy": "approximate"
   },
   {
@@ -39339,8 +39339,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 43.666636,
-    "lng": -92.974934,
+    "lat": 43.679869,
+    "lng": -92.979621,
     "locationAccuracy": "approximate"
   },
   {
@@ -39598,8 +39598,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 44.62278,
-    "lng": -93.756408,
+    "lat": 44.636793,
+    "lng": -93.859615,
     "locationAccuracy": "approximate"
   },
   {
@@ -39709,8 +39709,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 39.729622,
-    "lng": -86.190562,
+    "lat": 39.82364,
+    "lng": -86.057365,
     "locationAccuracy": "approximate"
   },
   {
@@ -40562,8 +40562,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.207514,
-    "lng": -74.04099,
+    "lat": 40.235209,
+    "lng": -74.107376,
     "locationAccuracy": "approximate"
   },
   {
@@ -41450,8 +41450,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.3262,
-    "lng": -89.6159,
+    "lat": 35.320775,
+    "lng": -89.626394,
     "locationAccuracy": "approximate"
   },
   {
@@ -41487,8 +41487,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.917612,
-    "lng": -88.764709,
+    "lat": 35.88066,
+    "lng": -88.757383,
     "locationAccuracy": "approximate"
   },
   {
@@ -41820,9 +41820,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.70576,
-    "lng": -78.591535,
-    "locationAccuracy": "approximate"
+    "lat": 35.70536,
+    "lng": -78.600542,
+    "locationAccuracy": "exact"
   },
   {
     "id": "d4686e3b-b03f-4848-8a0a-d4f5cb464d04",
@@ -42153,8 +42153,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.789808,
-    "lng": -78.480524,
+    "lat": 35.806423,
+    "lng": -78.479423,
     "locationAccuracy": "approximate"
   },
   {
@@ -42412,8 +42412,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.11456,
-    "lng": -80.896948,
+    "lat": 35.116632,
+    "lng": -80.91973,
     "locationAccuracy": "approximate"
   },
   {
@@ -43633,8 +43633,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.893496,
-    "lng": -84.764928,
+    "lat": 33.869232,
+    "lng": -84.717654,
     "locationAccuracy": "approximate"
   },
   {
@@ -43929,8 +43929,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.76627,
-    "lng": -84.534675,
+    "lat": 33.796943,
+    "lng": -84.492769,
     "locationAccuracy": "approximate"
   },
   {
@@ -44077,9 +44077,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.482454,
-    "lng": -84.605816,
-    "locationAccuracy": "approximate"
+    "lat": 33.442565,
+    "lng": -84.614407,
+    "locationAccuracy": "exact"
   },
   {
     "id": "b7091202-7edd-4419-8ac2-4aa8b23d6a91",
@@ -44336,8 +44336,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.792353,
-    "lng": -84.626483,
+    "lat": 33.766323,
+    "lng": -84.668679,
     "locationAccuracy": "approximate"
   },
   {
@@ -44706,8 +44706,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 31.078017,
-    "lng": -97.605598,
+    "lat": 31.109284,
+    "lng": -97.623798,
     "locationAccuracy": "approximate"
   },
   {
@@ -45076,8 +45076,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 29.942881,
-    "lng": -98.402342,
+    "lat": 29.853701,
+    "lng": -98.407553,
     "locationAccuracy": "approximate"
   },
   {
@@ -45335,9 +45335,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 29.521287,
-    "lng": -98.496535,
-    "locationAccuracy": "approximate"
+    "lat": 29.484151,
+    "lng": -98.236346,
+    "locationAccuracy": "exact"
   },
   {
     "id": "694b3644-ed05-4ffc-88f5-ad8eea51a33d",
@@ -45520,8 +45520,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 26.288687,
-    "lng": -80.126354,
+    "lat": 26.280303,
+    "lng": -80.126663,
     "locationAccuracy": "approximate"
   },
   {
@@ -45742,8 +45742,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 25.8901,
-    "lng": -80.1867,
+    "lat": 25.906479,
+    "lng": -80.153403,
     "locationAccuracy": "approximate"
   },
   {
@@ -45816,8 +45816,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 36.829292,
-    "lng": -84.849687,
+    "lat": 36.825544,
+    "lng": -84.83852,
     "locationAccuracy": "approximate"
   },
   {
@@ -46260,8 +46260,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 37.985833,
-    "lng": -85.717173,
+    "lat": 38.01556,
+    "lng": -85.703532,
     "locationAccuracy": "approximate"
   },
   {
@@ -46482,8 +46482,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.247372,
-    "lng": -103.801434,
+    "lat": 40.254043,
+    "lng": -103.847272,
     "locationAccuracy": "approximate"
   },
   {
@@ -46556,8 +46556,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.71174,
-    "lng": -112.164556,
+    "lat": 41.674666,
+    "lng": -112.179787,
     "locationAccuracy": "approximate"
   },
   {
@@ -46630,8 +46630,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.38788,
-    "lng": -111.850791,
+    "lat": 40.383703,
+    "lng": -111.975794,
     "locationAccuracy": "approximate"
   },
   {
@@ -46667,8 +46667,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.376786,
-    "lng": -111.797225,
+    "lat": 40.344026,
+    "lng": -111.790188,
     "locationAccuracy": "approximate"
   },
   {
@@ -46963,9 +46963,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 38.731374,
-    "lng": -87.695526,
-    "locationAccuracy": "approximate"
+    "lat": 38.716693,
+    "lng": -87.682431,
+    "locationAccuracy": "exact"
   },
   {
     "id": "fbaac0bc-df97-4dc8-bce7-a24b89894797",
@@ -47191,9 +47191,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 42.495584,
-    "lng": -89.026982,
-    "locationAccuracy": "approximate"
+    "lat": 42.470488,
+    "lng": -89.043213,
+    "locationAccuracy": "exact"
   },
   {
     "id": "dfbae9d9-cb7a-4679-8ef1-0fbadd31a2a2",
@@ -47948,9 +47948,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 43.08159,
-    "lng": -88.262879,
-    "locationAccuracy": "approximate"
+    "lat": 43.077342,
+    "lng": -88.197282,
+    "locationAccuracy": "exact"
   },
   {
     "id": "d956f146-4cfd-43e5-a873-f8ba851de7ea",
@@ -48336,8 +48336,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.240721,
-    "lng": -80.887317,
+    "lat": 35.257024,
+    "lng": -80.872808,
     "locationAccuracy": "approximate"
   },
   {
@@ -48376,9 +48376,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 28.254892,
-    "lng": -82.188484,
-    "locationAccuracy": "approximate"
+    "lat": 28.287523,
+    "lng": -82.18795,
+    "locationAccuracy": "exact"
   },
   {
     "id": "688d657d-f318-45c1-9f17-06f445fa359a",
@@ -48863,8 +48863,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.616499,
-    "lng": -86.352902,
+    "lat": 41.672454,
+    "lng": -86.235427,
     "locationAccuracy": "approximate"
   },
   {
@@ -49011,9 +49011,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.489553,
-    "lng": -79.899419,
-    "locationAccuracy": "approximate"
+    "lat": 40.506337,
+    "lng": -80.118315,
+    "locationAccuracy": "exact"
   },
   {
     "id": "02cfac89-9753-44eb-af03-ff4bcbe4267f",
@@ -49492,8 +49492,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 30.178273,
-    "lng": -85.654529,
+    "lat": 30.177162,
+    "lng": -85.688968,
     "locationAccuracy": "approximate"
   },
   {
@@ -49825,8 +49825,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.725255,
-    "lng": -111.977254,
+    "lat": 40.725676,
+    "lng": -112.047377,
     "locationAccuracy": "approximate"
   },
   {
@@ -50380,9 +50380,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.2412,
-    "lng": -81.5526,
-    "locationAccuracy": "approximate"
+    "lat": 41.190259,
+    "lng": -81.506186,
+    "locationAccuracy": "exact"
   },
   {
     "id": "f064f679-1e85-4372-bdf9-549318c00d70",
@@ -50922,9 +50922,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 27.80598,
-    "lng": -97.498991,
-    "locationAccuracy": "approximate"
+    "lat": 27.816563,
+    "lng": -97.525267,
+    "locationAccuracy": "exact"
   },
   {
     "id": "fdd678d2-60a0-4b54-8d2a-7c3b73b62fd6",
@@ -51794,8 +51794,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 46.745796,
-    "lng": -92.222423,
+    "lat": 46.754156,
+    "lng": -92.14956,
     "locationAccuracy": "approximate"
   },
   {
@@ -52130,9 +52130,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 39.986574,
-    "lng": -104.821512,
-    "locationAccuracy": "approximate"
+    "lat": 40.011895,
+    "lng": -104.81285,
+    "locationAccuracy": "exact"
   },
   {
     "id": "018e0e63-2754-4bd6-8eb2-9ef11529cba8",
@@ -52167,8 +52167,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.823035,
-    "lng": -87.660757,
+    "lat": 41.828008,
+    "lng": -87.726869,
     "locationAccuracy": "approximate"
   },
   {
@@ -53277,8 +53277,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.048979,
-    "lng": -96.172151,
+    "lat": 33.069527,
+    "lng": -96.147242,
     "locationAccuracy": "approximate"
   },
   {
@@ -54017,8 +54017,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 35.11456,
-    "lng": -80.896948,
+    "lat": 35.135691,
+    "lng": -80.97598,
     "locationAccuracy": "approximate"
   },
   {
@@ -54498,8 +54498,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.891775,
-    "lng": -87.856644,
+    "lat": 41.915319,
+    "lng": -87.854045,
     "locationAccuracy": "approximate"
   },
   {
@@ -55645,8 +55645,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.489998,
-    "lng": -88.099915,
+    "lat": 41.51449,
+    "lng": -88.186779,
     "locationAccuracy": "approximate"
   },
   {
@@ -56644,9 +56644,9 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 33.327197,
-    "lng": -81.789187,
-    "locationAccuracy": "approximate"
+    "lat": 33.351544,
+    "lng": -81.803272,
+    "locationAccuracy": "exact"
   },
   {
     "id": "dbec3c0a-7d3d-414e-81b4-67372536712f",
@@ -57088,8 +57088,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 37.031114,
-    "lng": -88.350811,
+    "lat": 37.037126,
+    "lng": -88.348295,
     "locationAccuracy": "approximate"
   },
   {
@@ -57273,8 +57273,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 40.109808,
-    "lng": -111.654782,
+    "lat": 40.122905,
+    "lng": -111.662501,
     "locationAccuracy": "approximate"
   },
   {
@@ -57421,8 +57421,8 @@
     "coiOnFile": false,
     "msaStatus": false,
     "rating": null,
-    "lat": 41.110372,
-    "lng": -104.784536,
+    "lat": 41.092614,
+    "lng": -104.853247,
     "locationAccuracy": "approximate"
   },
   {

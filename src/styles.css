@@ -807,3 +807,4 @@ body {
 .visibility-title { margin-bottom: 8px; font-size: 13px; font-weight: 700; color: #312e81; }
 .visibility-box .chip { background: #fff; }
 .visibility-box .chip.active { background: var(--hpp-green); }
+.admin-backup { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }

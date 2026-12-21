@@ -33,3 +33,19 @@ export const unrateSub = id => api(`/subs/${encodeURIComponent(id)}/rating`, { m
 // Admin tab: the access list (who can use SubFinder and which business units they see)
 export const getAccess = () => api('/admin/access')
 export const saveAccess = access => api('/admin/access', { method: 'PUT', body: access })
+
+// Admin tab: saves the previous subcontractor list (before it was replaced) as a file.
+export async function downloadBackup() {
+  const response = await fetch('/api/admin/backup', { credentials: 'same-origin', cache: 'no-store', headers: devHeaders() })
+  if (!response.ok) {
+    const data = await response.json().catch(() => ({}))
+    throw new Error(data.error || `Download failed (${response.status})`)
+  }
+  const name = /filename="([^"]+)"/.exec(response.headers.get('Content-Disposition') || '')?.[1] || 'subfinder-backup.json'
+  const url = URL.createObjectURL(await response.blob())
+  const link = Object.assign(document.createElement('a'), { href: url, download: name })
+  document.body.appendChild(link)
+  link.click()
+  link.remove()
+  setTimeout(() => URL.revokeObjectURL(url), 1000)
+}

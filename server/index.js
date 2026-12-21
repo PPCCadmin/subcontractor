@@ -22,6 +22,9 @@ const port = Number(process.env.PORT || 80)
 
 const seed = JSON.parse(fs.readFileSync(seedFile, 'utf8'))
 const seedById = new Map(seed.map(sub => [sub.id, sub]))
+// The starting list as it was before the vetted list replaced it.
+const REPLACED_ON = '2026-12-21'
+const oldSeedFile = path.join(root, 'server', 'backups', `subcontractors-before-${REPLACED_ON}.json`)
 // Storage is checked once at startup; until then (or if it fails) the app is
 // read-only and admins are told why.
 let store = null
@@ -70,6 +73,14 @@ async function updateSub(id, change) {
   throw new ConflictError('Too many simultaneous changes, please try again.')
 }
 
+// A starting list with the saved documents laid over it: saved versions
+// replace their originals and subcontractors added in the app go on the end.
+function withSaved(list, saved) {
+  const savedById = new Map(saved.map(sub => [sub.id, sub]))
+  const listed = new Set(list.map(sub => sub.id))
+  return [...list.map(sub => savedById.get(sub.id) || sub), ...saved.filter(sub => !listed.has(sub.id))]
+}
+
 app.get('/health', (req, res) => res.type('text/plain').send('healthy\n'))
 
 app.get('/api/me', asyncRoute(async (req, res) => {
@@ -90,9 +101,7 @@ app.get('/api/subs', asyncRoute(async (req, res) => {
       problem = describeStorageError(error)
     }
   }
-  const savedById = new Map(saved.map(sub => [sub.id, sub]))
-  const subs = seed.map(sub => savedById.get(sub.id) || sub)
-  for (const sub of saved) if (!seedById.has(sub.id)) subs.push(sub)
+  const subs = withSaved(seed, saved)
 
   // Each user only receives the subcontractors they're allowed to see.
   const user = await getUser(req)
@@ -188,6 +197,20 @@ app.get('/api/admin/access', requireAdmin, asyncRoute(async (req, res) => {
 app.put('/api/admin/access', requireAdmin, requireStore, asyncRoute(async (req, res) => {
   const doc = await access.save(req.body || {}, req.body?.version, { email: req.user.email, emergency: req.user.builtInAdmin })
   res.json({ ...doc.value, version: doc.etag })
+}))
+
+// Download the previous subcontractor list as one file: the old starting list
+// plus every edit, rating and addition saved in the app before it was replaced.
+app.get('/api/admin/backup', requireAdmin, asyncRoute(async (req, res) => {
+  if (!store) return res.status(503).json({ error: "The server can't reach storage right now, so the backup would be missing saved edits. Try again in a moment." })
+  const oldSeed = JSON.parse(await fs.promises.readFile(oldSeedFile, 'utf8'))
+  const subs = withSaved(oldSeed, await store.listArchive())
+  res.set('Cache-Control', 'no-store').attachment(`subfinder-backup-before-${REPLACED_ON}.json`).json({
+    description: `SubFinder subcontractor list as it was before it was replaced on ${REPLACED_ON}, including edits, ratings and additions made in the app.`,
+    downloadedAt: new Date().toISOString(),
+    count: subs.length,
+    subs,
+  })
 }))
 
 app.use('/api', (req, res) => res.status(404).json({ error: 'Not found.' }))

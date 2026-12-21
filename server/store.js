@@ -4,6 +4,10 @@
 // stored as one JSON document keyed by its id; the original seed data in
 // subcontractors.json is never modified.
 //
+// The documents live in a dataset folder (DATASET below). When the whole list
+// is replaced, the folder name changes: the new list starts clean and the
+// previous documents stay where they were as a backup (listArchive).
+//
 //   AZURE_STORAGE_CONNECTION_STRING set -> Azure Blob Storage (production)
 //   DATA_DIR set                        -> JSON files in that folder (local dev,
 //                                          or an Azure Files mount)
@@ -16,7 +20,12 @@ import { BlobServiceClient } from '@azure/storage-blob'
 
 export class ConflictError extends Error {}
 
-const blobName = id => `subs/${encodeURIComponent(id)}.json`
+// Current list: the vetted list loaded on 2026-12-21.
+const DATASET = 'subs-2026-12'
+// The list before that. Never written to any more, only read for the backup.
+const ARCHIVE = 'subs'
+
+const blobName = id => `${DATASET}/${encodeURIComponent(id)}.json`
 const settingsName = name => `settings/${name}.json`
 
 async function mapLimit(items, limit, fn) {
@@ -51,13 +60,8 @@ function blobStore(connectionString, containerName) {
 
   return {
     kind: 'azure-blob',
-    async list() {
-      await init()
-      const names = []
-      for await (const item of container.listBlobsFlat({ prefix: 'subs/' })) names.push(item.name)
-      const docs = await mapLimit(names, 16, read)
-      return docs.filter(Boolean).map(doc => doc.sub)
-    },
+    list: () => listFolder(DATASET),
+    listArchive: () => listFolder(ARCHIVE),
     async get(id) {
       await init()
       return read(blobName(id))
@@ -79,6 +83,14 @@ function blobStore(connectionString, containerName) {
     },
   }
 
+  async function listFolder(folder) {
+    await init()
+    const names = []
+    for await (const item of container.listBlobsFlat({ prefix: `${folder}/` })) names.push(item.name)
+    const docs = await mapLimit(names, 16, read)
+    return docs.filter(Boolean).map(doc => doc.sub)
+  }
+
   async function write(name, value, etag) {
     const conditions = etag === null ? { ifNoneMatch: '*' } : etag ? { ifMatch: etag } : undefined
     const body = JSON.stringify(value)
@@ -95,7 +107,9 @@ function blobStore(connectionString, containerName) {
 }
 
 function fileStore(dir) {
-  const file = id => path.join(dir, `${encodeURIComponent(id)}.json`)
+  // The previous list's documents sit directly in `dir`.
+  const subsDir = path.join(dir, DATASET)
+  const file = id => path.join(subsDir, `${encodeURIComponent(id)}.json`)
   const settingsFile = name => path.join(dir, 'settings', `${name}.json`)
   const read = async target => {
     try {
@@ -109,12 +123,8 @@ function fileStore(dir) {
 
   return {
     kind: 'files',
-    async list() {
-      await fs.mkdir(dir, { recursive: true })
-      const names = (await fs.readdir(dir)).filter(name => name.endsWith('.json'))
-      const docs = await Promise.all(names.map(name => read(path.join(dir, name))))
-      return docs.filter(Boolean).map(doc => doc.sub)
-    },
+    list: () => listFolder(subsDir),
+    listArchive: () => listFolder(dir),
     async get(id) {
       return read(file(id))
     },
@@ -128,6 +138,13 @@ function fileStore(dir) {
     async putDoc(name, value, etag) {
       await write(settingsFile(name), value, etag)
     },
+  }
+
+  async function listFolder(folder) {
+    await fs.mkdir(folder, { recursive: true })
+    const names = (await fs.readdir(folder)).filter(name => name.endsWith('.json'))
+    const docs = await Promise.all(names.map(name => read(path.join(folder, name))))
+    return docs.filter(Boolean).map(doc => doc.sub)
   }
 
   async function write(target, value, etag) {

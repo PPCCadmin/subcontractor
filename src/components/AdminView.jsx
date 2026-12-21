@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { getAccess, saveAccess } from '../lib/api.js'
+import { getAccess, saveAccess, downloadBackup } from '../lib/api.js'
 import { PlusIcon, TrashIcon, SearchIcon } from './icons.jsx'
 
 const EMAIL_PATTERN = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
@@ -21,6 +21,17 @@ export default function AdminView({ currentEmail }) {
   const [newEmail, setNewEmail] = useState('')
   const [newName, setNewName] = useState('')
   const [search, setSearch] = useState('')
+  const [backup, setBackup] = useState({ busy: false, error: '' })
+
+  const getBackup = async () => {
+    setBackup({ busy: true, error: '' })
+    try {
+      await downloadBackup()
+      setBackup({ busy: false, error: '' })
+    } catch (error) {
+      setBackup({ busy: false, error: error.message })
+    }
+  }
 
   const load = () => {
     setLoadError('')
@@ -207,6 +218,15 @@ export default function AdminView({ currentEmail }) {
           })}
 
           {!users.length && <div className="admin-note">Nobody added yet. Add people above to give them access.</div>}
+        </div>
+      </section>
+
+      <section className="admin-card">
+        <h3>Backup of the old list</h3>
+        <p className="admin-note">The subcontractor list was replaced with the vetted list on December 21, 2026. The old list is kept as a backup, with every edit, rating and addition made in SubFinder before then.</p>
+        <div className="admin-backup">
+          <button className="btn secondary" onClick={getBackup} disabled={backup.busy}>{backup.busy ? 'Preparing…' : 'Download the old list'}</button>
+          {backup.error && <span className="admin-message error">{backup.error}</span>}
         </div>
       </section>
 

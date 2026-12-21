@@ -27,8 +27,16 @@ npm run build && npm start
 - Azure Blob Storage for saved edits and ratings
 
 ## Data
-1,287 subcontractors preloaded in public/subcontractors.json.
+1,539 vetted subcontractors preloaded in public/subcontractors.json (from the "Vetted 12_18_26" spreadsheet, loaded 2026-12-21).
 Edits never change that file: each edited or added subcontractor is saved as its own JSON document in storage and merged over the seed data when the app loads.
+
+### The list before 2026-12-21 (backup)
+Replacing the list deleted nothing:
+- The previous starting list (4,968 subcontractors) is `server/backups/subcontractors-before-2026-12-21.json`.
+- Edits, ratings and additions saved before then are still in storage under `subs/`. The current list saves under `subs-2026-12/` (`DATASET` in `server/store.js`), so the old documents are never touched.
+- Admins can download both merged into one file: Admin tab > **Backup of the old list**.
+
+To replace the list again: move the current `public/subcontractors.json` into `server/backups/`, put the new list in its place, and give `DATASET` a new name (pointing `ARCHIVE` and `REPLACED_ON` in `server/index.js` at the list being retired).
 
 ## Who can use it (Admin tab)
 Admins manage access in the **Admin** tab:

@@ -31,7 +31,7 @@ export const CANONICAL_SERVICES = [
 const SERVICE_PATTERNS = {
   Milling: [/\bmill(ing)?\b/, /\bmills?\b/],
   'Asphalt Plant': [
-    /asp(ha|ah)lt\s*plant/,
+    /a(sp(ha|ah)|psha)lt\s*plant/,
     /own[s]?\s+(their\s+)?(own\s+)?plant/,
     /plant\s+owner/
   ],
@@ -45,7 +45,7 @@ const SERVICE_PATTERNS = {
   Aggregate: [/aggregate/, /gravel/, /\bstone\b/, /quarry/, /sand\s*(and|&)?\s*gravel/, /\bagg\b/],
   Trucking: [/truck(ing)?/, /haul(ing|er)?/, /dump\s*truck/, /freight/, /flatbed/, /lowboy/],
   Dumping: [/landfill/, /disposal/, /tipping/, /dump\s*(site|station|fee|yard|ing\s*site)/, /recycl(e|ing)\s*(center|yard)/, /transfer\s*station/],
-  Asphalt: [/asp(ha|ah)lt/, /paving/, /blacktop/, /overlay/, /mill\s*and\s*pave/],
+  Asphalt: [/a(sp(ha|ah)|psha)lt/, /paving/, /blacktop/, /overlay/, /mill\s*and\s*pave/],
   Concrete: [/concrete/, /flat\s*work/, /flatwork/],
   Sealcoat: [/seal\s*coat/, /sealcaot/, /selacoat/, /sealing/, /\bseal\b/],
   Striping: [/strip(e|ing)/, /line\s*striping/, /pavement\s*marking/],

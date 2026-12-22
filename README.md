@@ -27,9 +27,14 @@ npm run build && npm start
 - Azure Blob Storage for saved edits and ratings
 
 ## Data
-1,539 vetted subcontractors preloaded in public/subcontractors.json (from the "Vetted 12_18_26" spreadsheet, loaded 2026-12-21).
-Each sub's service categories come only from the services typed in that spreadsheet (`servicesRaw`): one category per typed service, nothing inferred from the company name, and a plant or supplier is not also given the general trade.
-Map pins were looked up from each address: the US Census geocoder first, then OpenStreetMap for the addresses Census did not find. `locationAccuracy` is `exact` when the house number was matched (1,358) and `approximate` when only the street (89) or only the town (92) could be placed. A saved record always uses the pin from this file.
+1,857 subcontractors preloaded in public/subcontractors.json. They arrive in verified batches, each a spreadsheet:
+- Batch 1: 1,539 Vetted ("Vetted 12_18_26", loaded 2026-12-21; it replaced the old list, see below).
+- Batch 2: 45 DNU ("DNU part 1 Batch 2 12.21.26", added 2026-12-22).
+- Batch 3: 273 Recommended ("Recommended 12.21.2026 Batch 3", added 2026-12-22).
+
+A later batch is added to the list; it replaces nothing. Every row is loaded exactly as typed (addresses are never corrected), so a vendor that is in two batches appears twice.
+Each sub's service categories come only from the services typed in its spreadsheet (`servicesRaw`): one category per typed service, nothing inferred from the company name, and a plant or supplier is not also given the general trade.
+Map pins were looked up from each address: the US Census geocoder first, then OpenStreetMap for the addresses Census did not find. `locationAccuracy` is `exact` when the house number was matched (1,656) and `approximate` when only the street (96) or only the town (105) could be placed. A match is refused when the lookup changed the compass direction (East for West) of the typed street. A saved record always uses the pin from this file.
 Edits never change that file: each edited or added subcontractor is saved as its own JSON document in storage and merged over the seed data when the app loads.
 
 ### The list before 2026-12-21 (backup)
